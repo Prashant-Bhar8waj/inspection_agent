@@ -1,0 +1,16 @@
+[project]
+name = "inspectagent"
+version = "0.1.0"
+description = "An inspection agent: a local language model that answers requests by calling vision tools over MCP"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.4", "torch>=2.5", "transformers>=5.16", "accelerate", "onnxruntime", "opencv-python", "pillow", "numpy", "matplotlib"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
