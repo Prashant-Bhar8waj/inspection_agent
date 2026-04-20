@@ -1,0 +1,290 @@
+{
+ "runs": [
+  {
+   "model": "Qwen3-1.7B",
+   "setup": "plain",
+   "tasks": 60,
+   "stops": {
+    "answered": 43,
+    "repeated call": 6,
+    "no tool call": 11
+   },
+   "minutes": 9.0,
+   "right": 15,
+   "right_by_labels": 16,
+   "by_kind": {
+    "lot_size": [
+     6,
+     6
+    ],
+    "missing": [
+     0,
+     6
+    ],
+    "count_type": [
+     0,
+     10
+    ],
+    "verdict": [
+     9,
+     30
+    ],
+    "scrap_count": [
+     0,
+     8
+    ]
+   },
+   "followed_rules": 35,
+   "needs_rules": 48,
+   "right_without_following": 0,
+   "tool_calls": 289,
+   "failed_calls": 75,
+   "no_answer": 17,
+   "median_seconds": 3.8,
+   "model_seconds": 524,
+   "tool_seconds": 13
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "setup": "guided",
+   "tasks": 60,
+   "stops": {
+    "no tool call": 19,
+    "repeated call": 23,
+    "answered": 18
+   },
+   "minutes": 9.3,
+   "right": 9,
+   "right_by_labels": 8,
+   "by_kind": {
+    "lot_size": [
+     6,
+     6
+    ],
+    "missing": [
+     2,
+     6
+    ],
+    "count_type": [
+     1,
+     10
+    ],
+    "verdict": [
+     0,
+     30
+    ],
+    "scrap_count": [
+     0,
+     8
+    ]
+   },
+   "followed_rules": 23,
+   "needs_rules": 48,
+   "right_without_following": 0,
+   "tool_calls": 279,
+   "failed_calls": 53,
+   "no_answer": 42,
+   "median_seconds": 6.7,
+   "model_seconds": 534,
+   "tool_seconds": 18
+  },
+  {
+   "model": "Qwen3-1.7B",
+   "setup": "judge",
+   "tasks": 60,
+   "stops": {
+    "answered": 52,
+    "no tool call": 7,
+    "repeated call": 1
+   },
+   "minutes": 6.9,
+   "right": 38,
+   "right_by_labels": 37,
+   "by_kind": {
+    "lot_size": [
+     6,
+     6
+    ],
+    "missing": [
+     0,
+     6
+    ],
+    "count_type": [
+     2,
+     10
+    ],
+    "verdict": [
+     30,
+     30
+    ],
+    "scrap_count": [
+     0,
+     8
+    ]
+   },
+   "followed_rules": 44,
+   "needs_rules": 48,
+   "right_without_following": 0,
+   "tool_calls": 167,
+   "failed_calls": 18,
+   "no_answer": 8,
+   "median_seconds": 5.3,
+   "model_seconds": 395,
+   "tool_seconds": 17
+  },
+  {
+   "model": "Qwen3-4B-Instruct-2507",
+   "setup": "plain",
+   "tasks": 60,
+   "stops": {
+    "no tool call": 38,
+    "answered": 21,
+    "turn limit": 1
+   },
+   "minutes": 28.8,
+   "right": 11,
+   "right_by_labels": 13,
+   "by_kind": {
+    "lot_size": [
+     3,
+     6
+    ],
+    "missing": [
+     6,
+     6
+    ],
+    "count_type": [
+     1,
+     10
+    ],
+    "verdict": [
+     1,
+     30
+    ],
+    "scrap_count": [
+     0,
+     8
+    ]
+   },
+   "followed_rules": 25,
+   "needs_rules": 48,
+   "right_without_following": 1,
+   "tool_calls": 365,
+   "failed_calls": 7,
+   "no_answer": 39,
+   "median_seconds": 28.4,
+   "model_seconds": 1694,
+   "tool_seconds": 33
+  },
+  {
+   "model": "Qwen3-4B-Instruct-2507",
+   "setup": "guided",
+   "tasks": 60,
+   "stops": {
+    "answered": 60
+   },
+   "minutes": 21.6,
+   "right": 52,
+   "right_by_labels": 52,
+   "by_kind": {
+    "lot_size": [
+     6,
+     6
+    ],
+    "missing": [
+     6,
+     6
+    ],
+    "count_type": [
+     8,
+     10
+    ],
+    "verdict": [
+     26,
+     30
+    ],
+    "scrap_count": [
+     6,
+     8
+    ]
+   },
+   "followed_rules": 42,
+   "needs_rules": 48,
+   "right_without_following": 4,
+   "tool_calls": 243,
+   "failed_calls": 6,
+   "no_answer": 0,
+   "median_seconds": 18.2,
+   "model_seconds": 1262,
+   "tool_seconds": 32
+  },
+  {
+   "model": "Qwen3-4B-Instruct-2507",
+   "setup": "judge",
+   "tasks": 60,
+   "stops": {
+    "answered": 60
+   },
+   "minutes": 6.4,
+   "right": 59,
+   "right_by_labels": 53,
+   "by_kind": {
+    "lot_size": [
+     6,
+     6
+    ],
+    "missing": [
+     6,
+     6
+    ],
+    "count_type": [
+     9,
+     10
+    ],
+    "verdict": [
+     30,
+     30
+    ],
+    "scrap_count": [
+     8,
+     8
+    ]
+   },
+   "followed_rules": 48,
+   "needs_rules": 48,
+   "right_without_following": 0,
+   "tool_calls": 76,
+   "failed_calls": 6,
+   "no_answer": 0,
+   "median_seconds": 5.7,
+   "model_seconds": 366,
+   "tool_seconds": 16
+  }
+ ],
+ "reference": {
+  "tasks": 60,
+  "pipeline_right_by_labels": 54,
+  "by_kind": {
+   "lot_size": [
+    6,
+    6
+   ],
+   "missing": [
+    6,
+    6
+   ],
+   "count_type": [
+    7,
+    10
+   ],
+   "verdict": [
+    29,
+    30
+   ],
+   "scrap_count": [
+    6,
+    8
+   ]
+  }
+ }
+}
