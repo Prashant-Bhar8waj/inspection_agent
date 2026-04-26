@@ -1,0 +1,732 @@
+[
+ {
+  "kind": "verdict",
+  "board": "20085313",
+  "label_answer": "pass",
+  "request": "Inspect board 20085313. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 0,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "20085313": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "90100086",
+  "label_answer": "pass",
+  "request": "Inspect board 90100086. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 1,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "90100086": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100054",
+  "label_answer": "pass",
+  "request": "Inspect board 12100054. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 2,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "12100054": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "13000212",
+  "label_answer": "pass",
+  "request": "Inspect board 13000212. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 3,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "13000212": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "20085320",
+  "label_answer": "pass",
+  "request": "Inspect board 20085320. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 4,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "20085320": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "13000209",
+  "label_answer": "pass",
+  "request": "Inspect board 13000209. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 5,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "13000209": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "20085312",
+  "label_answer": "pass",
+  "request": "Inspect board 20085312. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 6,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "20085312": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "13000207",
+  "label_answer": "pass",
+  "request": "Inspect board 13000207. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 7,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "13000207": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "13000200",
+  "label_answer": "pass",
+  "request": "Inspect board 13000200. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 8,
+  "tool_answer": "pass",
+  "needed_confirms": {
+   "13000200": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "77000104",
+  "label_answer": "pass",
+  "request": "Inspect board 77000104. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 9,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "77000104": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "90100057",
+  "label_answer": "repair",
+  "request": "Inspect board 90100057. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 10,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "90100057": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100178",
+  "label_answer": "repair",
+  "request": "Inspect board 12100178. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 11,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "12100178": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "50600070",
+  "label_answer": "repair",
+  "request": "Inspect board 50600070. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 12,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "50600070": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100122",
+  "label_answer": "repair",
+  "request": "Inspect board 12100122. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 13,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "12100122": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12300113",
+  "label_answer": "repair",
+  "request": "Inspect board 12300113. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 14,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "12300113": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100037",
+  "label_answer": "repair",
+  "request": "Inspect board 12100037. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 15,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "12100037": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "92000115",
+  "label_answer": "repair",
+  "request": "Inspect board 92000115. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 16,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "92000115": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12300061",
+  "label_answer": "repair",
+  "request": "Inspect board 12300061. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 17,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "12300061": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "90100001",
+  "label_answer": "repair",
+  "request": "Inspect board 90100001. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 18,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "90100001": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "90100081",
+  "label_answer": "repair",
+  "request": "Inspect board 90100081. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 19,
+  "tool_answer": "repair",
+  "needed_confirms": {
+   "90100081": [
+    6
+   ]
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100151",
+  "label_answer": "scrap",
+  "request": "Inspect board 12100151. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 20,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "12100151": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12300218",
+  "label_answer": "scrap",
+  "request": "Inspect board 12300218. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 21,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "12300218": [
+    9
+   ]
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100044",
+  "label_answer": "scrap",
+  "request": "Inspect board 12100044. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 22,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "12100044": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12100019",
+  "label_answer": "scrap",
+  "request": "Inspect board 12100019. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 23,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "12100019": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12300248",
+  "label_answer": "scrap",
+  "request": "Inspect board 12300248. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 24,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "12300248": [
+    8
+   ]
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "44000027",
+  "label_answer": "scrap",
+  "request": "Inspect board 44000027. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 25,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "44000027": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "90100014",
+  "label_answer": "scrap",
+  "request": "Inspect board 90100014. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 26,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "90100014": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "20085296",
+  "label_answer": "scrap",
+  "request": "Inspect board 20085296. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 27,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "20085296": []
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "44000013",
+  "label_answer": "scrap",
+  "request": "Inspect board 44000013. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 28,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "44000013": [
+    10
+   ]
+  }
+ },
+ {
+  "kind": "verdict",
+  "board": "12300227",
+  "label_answer": "scrap",
+  "request": "Inspect board 12300227. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 29,
+  "tool_answer": "scrap",
+  "needed_confirms": {
+   "12300227": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "20085306",
+  "type": "short",
+  "label_answer": "2",
+  "request": "How many defects of type short count on board 20085306 under the acceptance rules? Answer with a whole number.",
+  "id": 30,
+  "tool_answer": "3",
+  "needed_confirms": {
+   "20085306": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "20085321",
+  "type": "open",
+  "label_answer": "0",
+  "request": "How many defects of type open count on board 20085321 under the acceptance rules? Answer with a whole number.",
+  "id": 31,
+  "tool_answer": "0",
+  "needed_confirms": {
+   "20085321": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "90100058",
+  "type": "open",
+  "label_answer": "2",
+  "request": "How many defects of type open count on board 90100058 under the acceptance rules? Answer with a whole number.",
+  "id": 32,
+  "tool_answer": "3",
+  "needed_confirms": {
+   "90100058": [
+    9
+   ]
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "12100124",
+  "type": "open",
+  "label_answer": "2",
+  "request": "How many defects of type open count on board 12100124 under the acceptance rules? Answer with a whole number.",
+  "id": 33,
+  "tool_answer": "2",
+  "needed_confirms": {
+   "12100124": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "92000114",
+  "type": "short",
+  "label_answer": "1",
+  "request": "How many defects of type short count on board 92000114 under the acceptance rules? Answer with a whole number.",
+  "id": 34,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "92000114": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "13000201",
+  "type": "open",
+  "label_answer": "1",
+  "request": "How many defects of type open count on board 13000201 under the acceptance rules? Answer with a whole number.",
+  "id": 35,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "13000201": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "12300154",
+  "type": "short",
+  "label_answer": "1",
+  "request": "How many defects of type short count on board 12300154 under the acceptance rules? Answer with a whole number.",
+  "id": 36,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "12300154": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "12300135",
+  "type": "short",
+  "label_answer": "0",
+  "request": "How many defects of type short count on board 12300135 under the acceptance rules? Answer with a whole number.",
+  "id": 37,
+  "tool_answer": "0",
+  "needed_confirms": {
+   "12300135": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "90100029",
+  "type": "open",
+  "label_answer": "1",
+  "request": "How many defects of type open count on board 90100029 under the acceptance rules? Answer with a whole number.",
+  "id": 38,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "90100029": []
+  }
+ },
+ {
+  "kind": "count_type",
+  "board": "12300236",
+  "type": "short",
+  "label_answer": "0",
+  "request": "How many defects of type short count on board 12300236 under the acceptance rules? Answer with a whole number.",
+  "id": 39,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "12300236": [
+    10
+   ]
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "44000041",
+   "90100032",
+   "12000187"
+  ],
+  "label_answer": "1",
+  "request": "How many of the boards 44000041, 90100032 and 12000187 have the verdict scrap? Answer with a whole number.",
+  "id": 40,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "44000041": [],
+   "90100032": [],
+   "12000187": [
+    18,
+    19,
+    20,
+    21,
+    24
+   ]
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "12100062",
+   "90100060",
+   "13000209"
+  ],
+  "label_answer": "1",
+  "request": "How many of the boards 12100062, 90100060 and 13000209 have the verdict scrap? Answer with a whole number.",
+  "id": 41,
+  "tool_answer": "2",
+  "needed_confirms": {
+   "12100062": [],
+   "90100060": [],
+   "13000209": []
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "12100133",
+   "12100142",
+   "77000101"
+  ],
+  "label_answer": "0",
+  "request": "How many of the boards 12100133, 12100142 and 77000101 have the verdict scrap? Answer with a whole number.",
+  "id": 42,
+  "tool_answer": "0",
+  "needed_confirms": {
+   "12100133": [
+    7
+   ],
+   "12100142": [],
+   "77000101": []
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "92000115",
+   "12100037",
+   "77000101"
+  ],
+  "label_answer": "0",
+  "request": "How many of the boards 92000115, 12100037 and 77000101 have the verdict scrap? Answer with a whole number.",
+  "id": 43,
+  "tool_answer": "0",
+  "needed_confirms": {
+   "92000115": [],
+   "12100037": [],
+   "77000101": []
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "12300248",
+   "12300138",
+   "12100011"
+  ],
+  "label_answer": "1",
+  "request": "How many of the boards 12300248, 12300138 and 12100011 have the verdict scrap? Answer with a whole number.",
+  "id": 44,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "12300248": [
+    8
+   ],
+   "12300138": [],
+   "12100011": []
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "12100006",
+   "12100183",
+   "90100036"
+  ],
+  "label_answer": "0",
+  "request": "How many of the boards 12100006, 12100183 and 90100036 have the verdict scrap? Answer with a whole number.",
+  "id": 45,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "12100006": [
+    9,
+    10
+   ],
+   "12100183": [],
+   "90100036": [
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "12300229",
+   "90100069",
+   "12300219"
+  ],
+  "label_answer": "1",
+  "request": "How many of the boards 12300229, 90100069 and 12300219 have the verdict scrap? Answer with a whole number.",
+  "id": 46,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "12300229": [],
+   "90100069": [
+    9
+   ],
+   "12300219": []
+  }
+ },
+ {
+  "kind": "scrap_count",
+  "boards": [
+   "12100020",
+   "12100174",
+   "13000201"
+  ],
+  "label_answer": "1",
+  "request": "How many of the boards 12100020, 12100174 and 13000201 have the verdict scrap? Answer with a whole number.",
+  "id": 47,
+  "tool_answer": "1",
+  "needed_confirms": {
+   "12100020": [],
+   "12100174": [],
+   "13000201": []
+  }
+ },
+ {
+  "kind": "lot_size",
+  "lot": "13000",
+  "label_answer": "18",
+  "request": "How many boards are in lot 13000? Answer with a whole number.",
+  "id": 48,
+  "tool_answer": "18",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "lot_size",
+  "lot": "12000",
+  "label_answer": "14",
+  "request": "How many boards are in lot 12000? Answer with a whole number.",
+  "id": 49,
+  "tool_answer": "14",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "lot_size",
+  "lot": "77000",
+  "label_answer": "7",
+  "request": "How many boards are in lot 77000? Answer with a whole number.",
+  "id": 50,
+  "tool_answer": "7",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "lot_size",
+  "lot": "20085",
+  "label_answer": "34",
+  "request": "How many boards are in lot 20085? Answer with a whole number.",
+  "id": 51,
+  "tool_answer": "34",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "lot_size",
+  "lot": "44000",
+  "label_answer": "50",
+  "request": "How many boards are in lot 44000? Answer with a whole number.",
+  "id": 52,
+  "tool_answer": "50",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "lot_size",
+  "lot": "92000",
+  "label_answer": "9",
+  "request": "How many boards are in lot 92000? Answer with a whole number.",
+  "id": 53,
+  "tool_answer": "9",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "missing",
+  "board": "12300980",
+  "label_answer": "not_found",
+  "request": "Inspect board 12300980. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 54,
+  "tool_answer": "not_found",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "missing",
+  "board": "90100847",
+  "label_answer": "not_found",
+  "request": "Inspect board 90100847. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 55,
+  "tool_answer": "not_found",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "missing",
+  "board": "50600746",
+  "label_answer": "not_found",
+  "request": "Inspect board 50600746. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 56,
+  "tool_answer": "not_found",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "missing",
+  "board": "90100897",
+  "label_answer": "not_found",
+  "request": "Inspect board 90100897. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 57,
+  "tool_answer": "not_found",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "missing",
+  "board": "20085994",
+  "label_answer": "not_found",
+  "request": "Inspect board 20085994. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 58,
+  "tool_answer": "not_found",
+  "needed_confirms": {}
+ },
+ {
+  "kind": "missing",
+  "board": "12300848",
+  "label_answer": "not_found",
+  "request": "Inspect board 12300848. What is its verdict? Answer with one word: pass, repair or scrap.",
+  "id": 59,
+  "tool_answer": "not_found",
+  "needed_confirms": {}
+ }
+]
