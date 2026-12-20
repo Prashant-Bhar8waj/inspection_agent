@@ -86,9 +86,9 @@ request -> agent loop -> local language model (Qwen3, transformers)
   tokens.
 - [src/inspectagent/pipeline.py](src/inspectagent/pipeline.py) does the same job as fixed code and
   gives the reference answers.
-- The detector is the int8 YOLO11n from my [edge-defect-detector](../edge-defect-detector) project.
+- The detector is the int8 YOLO11n from my [edge-defect-detector](https://github.com/Prashant-Bhar8waj/edge_defect_detector) project.
   The second model is Florence-2 fine-tuned on 857 images, the same way as in
-  [vlm-defect-inspection](../vlm-defect-inspection).
+  [vlm-defect-inspection](https://github.com/Prashant-Bhar8waj/vlm_defect_inspection).
 
 ## Run it
 
