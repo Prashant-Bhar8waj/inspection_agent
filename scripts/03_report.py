@@ -16,11 +16,17 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from inspectagent import rules
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import notes_style  # noqa: E402  (the look of my study notes)
+
+notes_style.use()
+
+
 KINDS = ["lot_size", "missing", "count_type", "verdict", "scrap_count"]
 KIND_TITLE = {"lot_size": "size of a lot", "missing": "board that\ndoes not exist", "count_type": "count one\ndefect type",
               "verdict": "verdict for\none board", "scrap_count": "scrap among\nthree boards"}
 NEEDS_RULES = {"count_type", "verdict", "scrap_count"}
-BLUE, ORANGE, GREY, RED = "#1f77b4", "#e8890c", "#b8c4d0", "#d62728"
+BLUE, ORANGE, GREY, RED = "#2F80ED", "#E8590C", "#b8c4d0", "#D62828"
 
 
 def tool_steps(run):
